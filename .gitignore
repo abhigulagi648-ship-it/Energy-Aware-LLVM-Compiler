@@ -1,0 +1,54 @@
+# CMake / Ninja build output
+/build/
+/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+build.ninja
+.ninja_deps
+.ninja_log
+
+# Compiled objects and LLVM plugin binaries
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Generated LLVM IR, bitcode, assembly and runtime outputs
+*.ll
+*.bc
+*.s
+*.asm
+*.out
+*.profraw
+*.profdata
+
+# Generated experiment results (keep the folder with .gitkeep)
+/results/*
+!/results/.gitkeep
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# IDE / editor settings
+.vscode/
+.idea/
+*.code-workspace
+
+# Python cache (if helper scripts are added later)
+__pycache__/
+*.py[cod]
+
+# Local environment files / secrets
+.env
+.env.*
+!.env.example
